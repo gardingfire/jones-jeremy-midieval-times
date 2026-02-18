@@ -91,7 +91,7 @@ light_color = Color(1, 0.38431373, 0, 1)
 omni_range = 6.0
 
 [node name="OmniLight3D8" type="OmniLight3D" parent="Lights" unique_id=637360404]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.9, 6.1620874, -26.46851)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.9, 6.1620874, -25.46851)
 light_color = Color(1, 0.38431373, 0, 1)
 omni_range = 6.0
 
