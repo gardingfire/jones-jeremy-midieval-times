@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d2bkx36evu4tp"]
+
+[ext_resource type="PackedScene" uid="uid://ci2fbuj3y8rdg" path="res://assets/dungeon_assets/props/candles.glb" id="1_3ycx4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ycx4"]
+size = Vector3(0.5, 0.87, 0.4)
+
+[node name="Candles" type="StaticBody3D" unique_id=181955411]
+
+[node name="candles" parent="." unique_id=1920944386 instance=ExtResource("1_3ycx4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1167585538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08000001, 0.43499994, 0.030000046)
+shape = SubResource("BoxShape3D_3ycx4")

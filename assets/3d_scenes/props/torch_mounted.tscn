@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://crwjmasluegyo"]
+
+[ext_resource type="PackedScene" uid="uid://b5ih7uua2a5wh" path="res://assets/dungeon_assets/props/torch_mounted.glb" id="1_hw0lt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hw0lt"]
+size = Vector3(0.18642578, 0.53100586, 0.32)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1qv6y"]
+size = Vector3(0.55, 0.5651562, 0.62)
+
+[node name="TorchMounted" type="StaticBody3D" unique_id=959870233]
+
+[node name="torch_mounted2" parent="." unique_id=1332813110 instance=ExtResource("1_hw0lt")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1378734715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.272908e-05, -0.1203019, 0.15976319)
+shape = SubResource("BoxShape3D_hw0lt")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=639834523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0050426945, 0.39677328, 0.3097632)
+shape = SubResource("BoxShape3D_1qv6y")

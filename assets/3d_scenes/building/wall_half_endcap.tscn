@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://fnxjfhnetly2"]
+
+[ext_resource type="PackedScene" uid="uid://ylmwnhw7qosx" path="res://assets/dungeon_assets/building/wall_half_endcap.glb" id="1_qc7em"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w403l"]
+size = Vector3(2, 4, 1)
+
+[node name="WallHalfEndcap" type="StaticBody3D" unique_id=1353380360]
+
+[node name="wall_half_endcap2" parent="." unique_id=844175065 instance=ExtResource("1_qc7em")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=10165619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 2.0000002, 0)
+shape = SubResource("BoxShape3D_w403l")

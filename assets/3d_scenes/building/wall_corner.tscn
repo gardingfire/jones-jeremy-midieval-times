@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://28wgdq3uu7xf"]
+
+[ext_resource type="PackedScene" uid="uid://d1s70gs2m0p3h" path="res://assets/dungeon_assets/building/wall_corner.glb" id="1_q8l4i"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w07oy"]
+size = Vector3(1, 4, 2.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xw627"]
+size = Vector3(2.5, 4, 1)
+
+[node name="WallCorner" type="StaticBody3D" unique_id=1603062138]
+
+[node name="wall_corner2" parent="." unique_id=776858932 instance=ExtResource("1_q8l4i")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1006913807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.75)
+shape = SubResource("BoxShape3D_w07oy")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=567948960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 2, 0)
+shape = SubResource("BoxShape3D_xw627")

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dw5onjjs7esgl"]
+
+[ext_resource type="PackedScene" uid="uid://bvgph76yaskur" path="res://assets/dungeon_assets/props/chest_gold.glb" id="1_528t6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_528t6"]
+size = Vector3(1.7, 1.3000001, 1.43)
+
+[node name="ChestGold" type="StaticBody3D" unique_id=984811095]
+
+[node name="chest_gold2" parent="." unique_id=126677758 instance=ExtResource("1_528t6")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1741911745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65000004, 0.014999986)
+shape = SubResource("BoxShape3D_528t6")

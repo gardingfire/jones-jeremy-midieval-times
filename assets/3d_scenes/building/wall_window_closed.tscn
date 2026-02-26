@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cjqyewlg6ge1c"]
+
+[ext_resource type="PackedScene" uid="uid://bxlx1bq2bq52q" path="res://assets/dungeon_assets/building/wall_window_closed.glb" id="1_48i60"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fbxt0"]
+size = Vector3(4, 4, 1)
+
+[node name="WallWindowClosed" type="StaticBody3D" unique_id=1994572129]
+
+[node name="wall_window_closed2" parent="." unique_id=1699332740 instance=ExtResource("1_48i60")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=746783245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0000205, 0)
+shape = SubResource("BoxShape3D_fbxt0")

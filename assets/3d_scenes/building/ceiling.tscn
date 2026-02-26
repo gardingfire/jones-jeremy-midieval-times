@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cbi0aatb3leuf"]
+
+[ext_resource type="PackedScene" uid="uid://bj05p8cl2tq73" path="res://assets/dungeon_assets/building/ceiling.glb" id="1_rkban"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2m8br"]
+size = Vector3(4, 0.7435547, 4)
+
+[node name="Ceiling" type="StaticBody3D" unique_id=1099624721]
+
+[node name="ceiling" parent="." unique_id=9627478 instance=ExtResource("1_rkban")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1924033101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12822264, 0)
+shape = SubResource("BoxShape3D_2m8br")

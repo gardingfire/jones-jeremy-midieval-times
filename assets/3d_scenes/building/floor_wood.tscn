@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dxbrfptvdhyk4"]
+
+[ext_resource type="PackedScene" uid="uid://dlrbfcgkwe3em" path="res://assets/dungeon_assets/building/floor_wood.glb" id="1_8anh5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mt2vp"]
+size = Vector3(4, 0.15168457, 4)
+
+[node name="FloorWood" type="StaticBody3D" unique_id=1596844825]
+
+[node name="floor_wood" parent="." unique_id=868140501 instance=ExtResource("1_8anh5")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=99744728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.024157727, 0)
+shape = SubResource("BoxShape3D_mt2vp")

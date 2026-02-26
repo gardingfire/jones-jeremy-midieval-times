@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://u7jl42ebfkpb"]
+
+[ext_resource type="PackedScene" uid="uid://b8vdid2cjm2di" path="res://assets/dungeon_assets/building/wall_tsplit.glb" id="1_5jh5e"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v0ic7"]
+size = Vector3(4, 3.9499998, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x0fk7"]
+size = Vector3(2.5, 3.9499998, 1)
+
+[node name="WallTsplit" type="StaticBody3D" unique_id=353948988]
+
+[node name="wall_tsplit" parent="." unique_id=1397367806 instance=ExtResource("1_5jh5e")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1724438559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0286012, 0)
+shape = SubResource("BoxShape3D_v0ic7")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1886700150]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.278354e-08, 2.0286012, 0.75)
+shape = SubResource("BoxShape3D_x0fk7")

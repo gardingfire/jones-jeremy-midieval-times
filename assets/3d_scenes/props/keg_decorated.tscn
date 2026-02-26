@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://frdnwnsmm2t8"]
+
+[ext_resource type="PackedScene" uid="uid://ckdmecv78qk5f" path="res://assets/dungeon_assets/props/keg_decorated.glb" id="1_gg7ph"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gg7ph"]
+size = Vector3(3.5, 2.05, 2.04)
+
+[node name="KegDecorated" type="StaticBody3D" unique_id=1493281180]
+
+[node name="keg_decorated2" parent="." unique_id=1594393175 instance=ExtResource("1_gg7ph")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1112891013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06999987, 1.025, 0.01999998)
+shape = SubResource("BoxShape3D_gg7ph")

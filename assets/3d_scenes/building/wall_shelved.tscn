@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://blushtfbt4b62"]
+
+[ext_resource type="PackedScene" uid="uid://bgv8ow8eekone" path="res://assets/dungeon_assets/building/wall_shelved.glb" id="1_uq1aq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ei2hn"]
+size = Vector3(4, 4, 1)
+
+[node name="WallShelved" type="StaticBody3D" unique_id=353503250]
+
+[node name="wall_shelved" parent="." unique_id=745322193 instance=ExtResource("1_uq1aq")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1968324238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_ei2hn")

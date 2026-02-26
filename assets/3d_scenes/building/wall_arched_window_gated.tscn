@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cyok3m8x8i4b0"]
+
+[ext_resource type="PackedScene" uid="uid://c474ajuw7dqqt" path="res://assets/dungeon_assets/building/wall_archedwindow_gated.glb" id="1_j3qap"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ywmkb"]
+size = Vector3(4, 4, 1)
+
+[node name="Wall_ArchedWindow_gated" type="StaticBody3D" unique_id=2027842411]
+
+[node name="wall_archedwindow_gated2" parent="." unique_id=953082403 instance=ExtResource("1_j3qap")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=318863897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_ywmkb")
